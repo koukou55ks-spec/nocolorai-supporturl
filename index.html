@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NoColorAI Support</title>
+    <meta name="description" content="Support and contact information for NoColorAI." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #111018;
+        --muted: #5b5a66;
+        --accent: #1d4ed8;
+        --paper: #f8f4ef;
+        --halo: #fffaf3;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Space Grotesk", "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: radial-gradient(circle at 10% 10%, #ffffff 0%, var(--paper) 40%, #efe7df 100%);
+        min-height: 100vh;
+      }
+      .page {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 72px 24px 96px;
+      }
+      .card {
+        background: var(--halo);
+        border: 1px solid #e7e0d8;
+        border-radius: 20px;
+        padding: 32px;
+        box-shadow: 0 12px 40px rgba(24, 20, 31, 0.08);
+        position: relative;
+        overflow: hidden;
+      }
+      .card::after {
+        content: "";
+        position: absolute;
+        inset: -120px auto auto -120px;
+        width: 240px;
+        height: 240px;
+        border-radius: 999px;
+        background: radial-gradient(circle, rgba(29, 78, 216, 0.14), transparent 65%);
+      }
+      h1 {
+        font-family: "Fraunces", "Times New Roman", serif;
+        font-size: clamp(32px, 5vw, 44px);
+        margin: 0 0 12px;
+        letter-spacing: 0.2px;
+      }
+      p {
+        margin: 0 0 18px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 999px;
+        border: 1px solid #dad2c9;
+        background: #ffffff;
+        font-weight: 600;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+        margin-top: 28px;
+      }
+      .tile {
+        border: 1px solid #e7e0d8;
+        border-radius: 16px;
+        padding: 18px;
+        background: #fff;
+      }
+      .tile h2 {
+        font-size: 16px;
+        margin: 0 0 8px;
+        font-weight: 600;
+        color: var(--ink);
+      }
+      footer {
+        margin-top: 32px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <div class="pill">NoColorAI Support</div>
+        <h1>We are here to help.</h1>
+        <p>
+          Need assistance with NoColorAI? Send us an email and we will get back to you as soon as possible.
+        </p>
+        <p>
+          <strong>Support Email:</strong>
+          <a href="mailto:n56815562@gmail.com">n56815562@gmail.com</a>
+        </p>
+        <div class="grid">
+          <div class="tile">
+            <h2>Privacy Policy</h2>
+            <p>
+              Read how we handle data and privacy.
+              <a href="privacy.html">View policy</a>
+            </p>
+          </div>
+          <div class="tile">
+            <h2>Response Time</h2>
+            <p>We aim to respond within 2 business days.</p>
+          </div>
+          <div class="tile">
+            <h2>What to Include</h2>
+            <p>App version, device model, and a short description of the issue.</p>
+          </div>
+        </div>
+        <footer>
+          &copy; 2025 NoColorAI. All rights reserved.
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
